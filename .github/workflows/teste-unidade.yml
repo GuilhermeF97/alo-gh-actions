@@ -14,7 +14,7 @@ jobs:
         with:
           node-version: '18.x'
       - name: Instalar dependências
-        run: npm ci
+        run: npm install
       - name: Build
         run: npm run build
       - name: Rodar testes de unidade com Jest
